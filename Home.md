@@ -18,3 +18,38 @@
   ]
 }
 ```
+
+### primary_location.json
+```
+{
+  "primary_location": {
+    "city_region_pairs": [
+      [
+        "Shibuya",
+        "Tokyo"
+      ]
+    ],
+    "zipcode": [
+      "1510053"
+    ]
+  }
+}
+```
+
+### primary_public_location.json
+```
+{
+  "primary_public_location": {
+    "city": "Setagaya",
+    "region": "Tokyo",
+    "country": "Japan"
+  }
+}
+```
+
+### timezone.json
+```
+{
+  "timezone": "Asia/Tokyo"
+}
+```
